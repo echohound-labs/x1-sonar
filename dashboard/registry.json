@@ -222,7 +222,8 @@
     "name": "XDEX",
     "category": "DEX",
     "website": "https://xdex.xyz",
-    "deployer": "cveZ26DWAWDQb3jUubHmdEM3GxvYt6gqfxdxD2ASNNY"
+    "deployer": "cveZ26DWAWDQb3jUubHmdEM3GxvYt6gqfxdxD2ASNNY",
+    "cluster": "XDEX"
   },
   "6JbPTuxVuoTgyQeXFb9MH8C8nUY8NBbLP1Lu4B13JfMD": {
     "name": "Warp Bridge",
