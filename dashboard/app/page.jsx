@@ -71,26 +71,53 @@ const PAGE_SIZE = 200; // API max page size
 const SOLO_KEY = "__solo__";
 const SOLO_LABEL = "Solo / Unknown deployer";
 
-// Group rows by deployer ADDRESS (never by cluster label). `portfolios` is the
-// deployer → programs map built from the full program list, so whether a
-// deployer is "solo" depends on everything it deployed, not on which rows
-// survive the current filters or fit on the fetched page. A deployer with 2+
-// programs always forms its own group, labelled with its cluster name if it
-// has one (most common cluster across all its programs), otherwise the
-// shortened address. Only single-program deployers and programs with no
-// deployer land in the final "Solo / Unknown deployer" section. Groups are
-// ordered by total activity of their visible rows (TX 30D, then TX 24h);
-// rows keep the table's current sort within a group.
+// Group rows by CLUSTER when the program has a cluster label, otherwise by
+// deployer ADDRESS. All programs sharing a cluster name land in one group
+// even if different wallets deployed them. A no-cluster program groups under
+// its deployer's address when that deployer deployed 2+ programs in total;
+// `portfolios` is the deployer → programs map built from the full program
+// list, so that count does not depend on which rows survive the current
+// filters or fit on the fetched page. Only no-cluster programs whose deployer
+// deployed exactly one program (or that have no deployer) land in the final
+// "Solo / Unknown deployer" section. Groups are ordered by total activity of
+// their visible rows (TX 30D, then TX 24h); rows keep the table's current
+// sort within a group.
 function groupByDeployer(rows, portfolios) {
+  // Full-list totals per group, for the "N of M programs" header count.
+  const clusterTotal = new Map();
+  const addrTotal = new Map(); // deployer → its programs with no cluster
+  for (const [d, list] of portfolios) {
+    for (const e of list) {
+      if (e.cluster) clusterTotal.set(e.cluster, (clusterTotal.get(e.cluster) || 0) + 1);
+      else addrTotal.set(d, (addrTotal.get(d) || 0) + 1);
+    }
+  }
+
   const groups = new Map();
   const solo = { key: SOLO_KEY, label: SOLO_LABEL, rows: [], tx30d: 0, tx24h: 0 };
   for (const p of rows) {
+    const c = clusterOf(p);
     const d = deployerOf(p);
-    const total = d ? (portfolios.get(d) || []).length : 0;
     let g = solo;
-    if (total >= 2) {
-      if (!groups.has(d)) groups.set(d, { key: d, title: d, total, rows: [], tx30d: 0, tx24h: 0 });
-      g = groups.get(d);
+    if (c) {
+      const key = `cluster:${c}`;
+      if (!groups.has(key)) {
+        groups.set(key, {
+          key, label: c, total: clusterTotal.get(c) || 0, deployers: new Set(),
+          rows: [], tx30d: 0, tx24h: 0,
+        });
+      }
+      g = groups.get(key);
+      if (d) g.deployers.add(d);
+    } else if (d && (portfolios.get(d) || []).length >= 2) {
+      const key = `deployer:${d}`;
+      if (!groups.has(key)) {
+        groups.set(key, {
+          key, label: `${d.slice(0, 8)}…`, title: d, total: addrTotal.get(d) || 0,
+          rows: [], tx30d: 0, tx24h: 0,
+        });
+      }
+      g = groups.get(key);
     }
     g.rows.push(p);
     g.tx30d += Number(p.tx_count_30d) || 0;
@@ -98,21 +125,12 @@ function groupByDeployer(rows, portfolios) {
   }
 
   const out = [...groups.values()];
-  const labelUse = new Map();
   for (const g of out) {
-    const clusters = new Map();
-    for (const e of portfolios.get(g.key)) {
-      if (e.cluster) clusters.set(e.cluster, (clusters.get(e.cluster) || 0) + 1);
-    }
-    const top = [...clusters.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0];
-    g.cluster = top ? top[0] : null;
-    g.label = g.cluster || `${g.key.slice(0, 8)}…`;
-    labelUse.set(g.label, (labelUse.get(g.label) || 0) + 1);
-  }
-  // Two deployer wallets can share a cluster name; keep them as separate
-  // groups and append the short address so the headers are distinguishable.
-  for (const g of out) {
-    if (g.cluster && labelUse.get(g.label) > 1) g.label = `${g.cluster} · ${g.key.slice(0, 8)}…`;
+    if (!g.deployers) continue;
+    const n = g.deployers.size;
+    g.title = n
+      ? `${g.label} cluster — ${n} deployer wallet${n === 1 ? "" : "s"}: ${[...g.deployers].join(", ")}`
+      : `${g.label} cluster`;
   }
   out.sort((a, b) => b.tx30d - a.tx30d || b.tx24h - a.tx24h || a.label.localeCompare(b.label));
   if (solo.rows.length) out.push(solo);
@@ -626,7 +644,7 @@ export default function Home() {
           <button
             className={`pill toggle ${byDeployer ? "on" : ""}`}
             onClick={() => setByDeployer((v) => !v)}
-            title="Group programs by deployer wallet, ordered by total activity"
+            title="Group programs by cluster, or by deployer wallet when a program has no cluster; ordered by total activity"
           >
             {byDeployer ? "◉" : "○"} Group by deployer
           </button>
