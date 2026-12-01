@@ -33,7 +33,8 @@
     "name": "Geiger Entropy Oracle",
     "category": "Oracle",
     "website": "https://geiger-dashboard.vercel.app",
-    "deployer": "FB4jp1T1YB5ttaeCEvNisqPmVpqfQyet4WxN6HsQdqxh"
+    "deployer": "FB4jp1T1YB5ttaeCEvNisqPmVpqfQyet4WxN6HsQdqxh",
+    "cluster": "X1 Forge"
   },
   "9yCbdExJXtxexpdEXAcmgGqTnPN4apJbhjZscS8ntk4j": {
     "name": "X1 Forge",
@@ -214,7 +215,8 @@
   "7ytRMwKykiJnbT3gdLXPCUZMzrTNZZbr7m2i7fwiyjbJ": {
     "name": "Vow Protocol",
     "category": "Staking",
-    "deployer": "BPmZB128HNvmzubP4rwJTTNLmk9ucK71Jtqt7MowKV8M"
+    "deployer": "BPmZB128HNvmzubP4rwJTTNLmk9ucK71Jtqt7MowKV8M",
+    "cluster": "Vow"
   },
   "sEsYH97wqmfnkzHedjNcw3zyJdPvUmsa9AixhS4b4fN": {
     "name": "XDEX",
@@ -443,7 +445,8 @@
   "12g4NFQmjL5PRZY8YQ9zJFZ1gWF3GSGBs868cekQqFsD": {
     "name": "Treasury Hunt",
     "category": "Game",
-    "deployer": "RqDMFxMKDN34yzB1TEL8dT55HBRL1B1peGyoeobyxfX"
+    "deployer": "RqDMFxMKDN34yzB1TEL8dT55HBRL1B1peGyoeobyxfX",
+    "cluster": "Treasury Hunt"
   },
   "SSCuJ3X6EBqp2JUwsnkr85vVjNjaEPDJvzBAsFrvJg6": {
     "name": "Account Compression",
@@ -465,127 +468,201 @@
     "category": "DEX"
   },
   "DdjRXzPs6UdtvhveAuWdciLryz63DiPPyLq7mdqPVjs5": {
+    "name": "Citizen Prove Swap",
+    "category": "DEX",
     "deployer": "2jchoLFVoxmJUcygc2cDfAqQb1yWUEjJihsw2ARbDRy3"
   },
   "7ag4XnrATk1etwj8m5uZWDGHipmj6m2YFabMyTdJ8Gz6": {
+    "name": "XoneSQ Escrow",
+    "category": "DEX",
     "deployer": "2sgQ7LzA7urZ4joMy4uU3Rcus82ZoLbHa54UvChJc9j3",
     "cluster": "X1NS"
   },
   "nfTbQtRpscYq1SGCkadj44Ka13EEqGMbBoq7ZhSefUs": {
+    "name": "X1NS Domain Tokenizer",
+    "category": "Utility",
     "deployer": "2sgQ7LzA7urZ4joMy4uU3Rcus82ZoLbHa54UvChJc9j3",
     "cluster": "X1NS"
   },
   "NLGgS9oZ43ufHjS6SAm8oAmAnhFRSkREFuzESJjMd7t": {
+    "name": "SPL Noop",
+    "category": "Utility",
     "deployer": "2sgQ7LzA7urZ4joMy4uU3Rcus82ZoLbHa54UvChJc9j3",
     "cluster": "X1NS"
   },
   "RECQbMcEjcFLj2nDLeHS387mEPqhgkBRoWkXLCpk18S": {
+    "name": "X1NS Records",
+    "category": "Utility",
     "deployer": "2sgQ7LzA7urZ4joMy4uU3Rcus82ZoLbHa54UvChJc9j3",
     "cluster": "X1NS"
   },
   "52bbc2ZApmC7EVvXBvYwzCaAx49R6iB68Hq7oUMid1tj": {
+    "name": "X1 Collection Minter",
+    "category": "NFT",
     "deployer": "2V3s3JEP2dN9pN2EdKXu5FKpvGPAJik8LukKzvCL1GuF",
     "cluster": "X1 Agent"
   },
   "2BL8k3Tfd5G36NSVbNUxEjPWvNwtduKDBHvpWaYGHeU2": {
+    "name": "Token Creator with LP Lock",
+    "category": "DEX",
+    "descriptive": true,
     "deployer": "2zotLCHPhTazmMVaRg9y4bmRm8mbBHb5XuvbV4mcQRAS",
     "cluster": "PumX"
   },
   "2CxXcutsAteM8aFrtLU4j45wyKBS6KZvzn4SKX9pGGU9": {
+    "name": "XH AMM",
+    "category": "DEX",
     "deployer": "2zotLCHPhTazmMVaRg9y4bmRm8mbBHb5XuvbV4mcQRAS",
     "cluster": "PumX"
   },
   "4uuHmhKTe2LNsLDpF2wKr6XLvfEMh85wHHG8yTbCxHoM": {
+    "name": "Treasury Hunt (copy)",
+    "category": "Game",
     "deployer": "2zotLCHPhTazmMVaRg9y4bmRm8mbBHb5XuvbV4mcQRAS",
     "cluster": "PumX"
   },
   "5gf8Duyu2MyfrtX2st3JPUCQUQAigehPswFcNdyVqU7w": {
+    "name": "Crock Games Escrow",
+    "category": "Game",
     "deployer": "2zotLCHPhTazmMVaRg9y4bmRm8mbBHb5XuvbV4mcQRAS",
     "cluster": "PumX"
   },
   "AD9XHuozCmAP4ugndqnri8QPFETQMX7pK86nJ6Zr4DeA": {
+    "name": "PumX Burn-and-Mint",
+    "category": "Token",
     "deployer": "2zotLCHPhTazmMVaRg9y4bmRm8mbBHb5XuvbV4mcQRAS",
     "cluster": "PumX"
   },
   "AtFwgwNBBHLWjBn5QYcjMn6LFgMk3hGEM3ERAZGYwgsf": {
+    "name": "X1 Vortex",
+    "category": "Staking",
     "deployer": "2zotLCHPhTazmMVaRg9y4bmRm8mbBHb5XuvbV4mcQRAS",
     "cluster": "PumX"
   },
   "BTfPkLyPPgNw2Fy9o52cYWZeCBBGQXR7NmQbaEQYNbjY": {
+    "name": "PumX Burn",
+    "category": "Token",
     "deployer": "2zotLCHPhTazmMVaRg9y4bmRm8mbBHb5XuvbV4mcQRAS",
     "cluster": "PumX"
   },
   "BY72RyDdmHiwyVcSwqPK4zXD8NWyDAWXLBPTDuh2SuuN": {
+    "name": "THEO Adapter",
+    "category": "DEX",
     "deployer": "2zotLCHPhTazmMVaRg9y4bmRm8mbBHb5XuvbV4mcQRAS",
     "cluster": "PumX"
   },
   "CMM5sQY3wvZazL6Wafi4iypv94rXR5HLE16nDkqZmUM3": {
+    "name": "Whale Stake (2nd deploy)",
+    "category": "Staking",
     "deployer": "2zotLCHPhTazmMVaRg9y4bmRm8mbBHb5XuvbV4mcQRAS",
     "cluster": "PumX"
   },
   "F3um3hgmFNkYyXowQb8U6FXuvu4gWWjDLpXmqsWpMahG": {
+    "name": "THEO Vault",
+    "category": "Staking",
     "deployer": "2zotLCHPhTazmMVaRg9y4bmRm8mbBHb5XuvbV4mcQRAS",
     "cluster": "PumX"
   },
   "ESCP55bDLVDhyiNYbnrdGoNCt2H8tyJHaq8zX4Mskkn9": {
+    "name": "Match Escrow",
+    "category": "Game",
+    "descriptive": true,
     "deployer": "3DSt34W8NQv3NEaWoocqZtRZahR9Zzaf9u4wfWKmY626"
   },
   "xen8pjUWEnRbm1eML9CGtHvmmQfruXMKUybqGjn3chv": {
+    "name": "XenBlocks Airdrop Tracker",
+    "category": "Utility",
     "deployer": "45bQSp8Xgvavg5fj6PAyqxR2Gd8nUbCFLFcsapmrFcyU"
   },
   "HpiCaEjRp6Jdm4B2e1kCNnBEm8gAzxcYWyv2Nan4ynW": {
+    "name": "Forge Vaults",
+    "category": "Utility",
     "deployer": "4dkKNqHwVt83oiBWgDQyt3LDEeSg8K9Yj9MSvAuUakM8"
   },
   "CpTj1VnQkGZJ8zZKyYaNe6YttKG1MTFn5B25ZnpPuuRs": {
+    "name": "CPMM Route Executor (x1-router)",
+    "category": "DEX",
+    "descriptive": true,
     "deployer": "4P8aUJfVEVKKZCBYKF7buC7RtCfvdjvzmkzgZ3g1U7p3"
   },
   "dXNTnQN1hxhjAsqmbG9ay3DtWbwfCtKs5FTv39mPaVj": {
+    "name": "SPL Stake Pool (2nd deploy)",
+    "category": "Staking",
     "deployer": "5j3sdjWCF96EtC8y3avrw3RiQPYTeohyKjaHWVnSX1N8"
   },
   "DathyGCzwULv6XtHb12FCEoJUXpjXgfhmFvBoHHZhZxJ": {
     "deployer": "6ECSj1h9QpgzBCpzjZPLJgwj66HS16BNmjckSWnZd952"
   },
   "Fr131uqEncXqpBNfqYDxPkKw5evfGdMQ3Y7Pq62Gto3": {
+    "name": "Whale Stake",
+    "category": "Staking",
     "deployer": "7dJK1sbR6Nysq2gCrKD5B7UL9YaMUZ9DmL3xqPkJxLBq"
   },
   "3geAsZiNaWDuTVtTbdWVQRitd55jY4UoWeeBmJFTJZmE": {
-    "deployer": "8fWyPAcmPv2yiKQRyw4Pjw4xJQMvapwZrVTj9PWiWzkz"
+    "name": "FortiBlox Router",
+    "category": "DEX",
+    "deployer": "8fWyPAcmPv2yiKQRyw4Pjw4xJQMvapwZrVTj9PWiWzkz",
+    "cluster": "FortiBlox"
   },
   "HbTbfPAnY2bT3zyo7x8Nw9mG4DMBDPLkpWgKzLGKB8qU": {
-    "deployer": "8fWyPAcmPv2yiKQRyw4Pjw4xJQMvapwZrVTj9PWiWzkz"
+    "name": "FortiBlox Limit Orders",
+    "category": "DEX",
+    "deployer": "8fWyPAcmPv2yiKQRyw4Pjw4xJQMvapwZrVTj9PWiWzkz",
+    "cluster": "FortiBlox"
   },
   "12Hy42BxNpgJkhC7XTdJ9sVxh8EacaR7upXhG4vgkcYK": {
+    "name": "X1City AI Access",
+    "category": "Utility",
     "deployer": "8Js4i7dd7V9dxBws89K7ZzphEAJvdwmbowhW9ysUP7wk",
     "cluster": "X1City"
   },
   "5xke3nmnBXtw6gqjWuK766AQQDaPYWZPvHqtTArKgFQg": {
+    "name": "X1City Citizenship",
+    "category": "Utility",
     "deployer": "8Js4i7dd7V9dxBws89K7ZzphEAJvdwmbowhW9ysUP7wk",
     "cluster": "X1City"
   },
   "28K3Ar73kUufK8PdYiUcfu7qdbV2BJQMgfDgqzYg7QKB": {
+    "name": "EternaStake",
+    "category": "Staking",
     "deployer": "9APPkUbLrvf716zwWuYLh9xp9Qf67AuYtsqSP831ANZa",
     "cluster": "Jack Staking"
   },
   "DppE8MMddNpBKRNT579uNnZ6agxDvSADFrxnz4iMVn8S": {
+    "name": "HWR Staking v2",
+    "category": "Staking",
     "deployer": "9APPkUbLrvf716zwWuYLh9xp9Qf67AuYtsqSP831ANZa",
     "cluster": "Jack Staking"
   },
   "8kmoPKtLAjjzQRN5i4emUsmWeu3LM5yPWFrsqZVyekhk": {
-    "deployer": "9oa7NAscCZ1kCQFZJng9gfwvDzrEvyWgx4F244PHmHPH"
+    "name": "XenCat Mint",
+    "category": "Bridge",
+    "deployer": "9oa7NAscCZ1kCQFZJng9gfwvDzrEvyWgx4F244PHmHPH",
+    "cluster": "XenCat"
   },
   "BXBZtvFfCtCapQgqFTxGQ9hgJTQZUoHFzBXD2V3ys5C5": {
-    "deployer": "9oa7NAscCZ1kCQFZJng9gfwvDzrEvyWgx4F244PHmHPH"
+    "name": "XenCat Validator Set",
+    "category": "Bridge",
+    "deployer": "9oa7NAscCZ1kCQFZJng9gfwvDzrEvyWgx4F244PHmHPH",
+    "cluster": "XenCat"
   },
   "AVfDQbDAyPWiE3F4yseGdKNmR4oFvzZk8Eyp3o5Wmnoy": {
+    "name": "EternaStake (2nd deploy)",
+    "category": "Staking",
     "deployer": "A5ST5ir7Pvj83XML1bct57yRpgZQQRKj9c3mGUanXW5Q"
   },
   "2sJsvYN1acCLoctnrc6uvQDpBMomLs5EZVvCw9DisXYV": {
     "deployer": "AM3S7mryu26SkFQArLuPGzuCVTc34e3ff3qZLfoccmBJ"
   },
   "26DoQvn9kae5gVjEveidPQJyezNFukFBzNxZJqsN8pho": {
+    "name": "Fomo3D",
+    "category": "Game",
     "deployer": "AnNTiDUNJsC5AejetFM8XiZHnWapaQzXKKmVFHeDohf9"
   },
   "A9B1Vwz7SUyMNXMY7WkA5LKQnnoRD7h6o3ksuJxrZajH": {
+    "name": "LP Farm (3)",
+    "category": "Staking",
+    "descriptive": true,
     "deployer": "Br1ZZ3KSVGwQcTrix2LyZsL84KxVCw5vCXHoTfTPzPsq"
   },
   "8k7XfaaHMyDGhbQc6PAoMKgJ2g8xrrTNxNeriqdEoX4T": {
@@ -593,75 +670,120 @@
     "cluster": "Bounty"
   },
   "FsZqFx3X36fRWzq7aYagrBdFVTTcebBbUu1B2aH8cfna": {
+    "name": "Commodity AMM",
+    "category": "DEX",
     "deployer": "BRBgaxdmMsgfWNj8BtutcF7CVcrhF2u2xnw2j58aLjtF",
     "cluster": "Bounty"
   },
   "kQBvQTyAGEQSu18XQ54Bd3C5VqgovWXBtKzLK3RDCgA": {
+    "name": "Agent Trading Pool (closed)",
+    "category": "Agent",
+    "descriptive": true,
     "deployer": "BRBgaxdmMsgfWNj8BtutcF7CVcrhF2u2xnw2j58aLjtF",
     "cluster": "Bounty"
   },
   "BC4y2dVdicttQCFSrBA9DjGxuHQrn3dikzds7twaRXu1": {
+    "name": "Master of the Epoch",
+    "category": "Game",
     "deployer": "Bt6Vftnm5fo4teksHYhcDhcQNZWnB568J89vUqL1Rqbx"
   },
   "Ci1qDtdoSh8mCtJTVoX1tArbnLydQUZYu9RiqukRFJpg": {
-    "deployer": "CCcJuC3B7EwAq47VCPfgbvHvjf2xkuCj6wAKxNZ7vcY2"
+    "name": "X1 Brains Farm",
+    "category": "Staking",
+    "deployer": "CCcJuC3B7EwAq47VCPfgbvHvjf2xkuCj6wAKxNZ7vcY2",
+    "cluster": "X1 Brains"
   },
   "DNSefSAJ41Fm3ijmEug8tkDYJrHDwYGVtFtn8wwvbgJM": {
-    "deployer": "CCcJuC3B7EwAq47VCPfgbvHvjf2xkuCj6wAKxNZ7vcY2"
+    "name": "X1 Brains Pairing",
+    "category": "Marketplace",
+    "deployer": "CCcJuC3B7EwAq47VCPfgbvHvjf2xkuCj6wAKxNZ7vcY2",
+    "cluster": "X1 Brains"
   },
   "GPB6HWneY8mPm9frsLyiQoNPdYrJJfqAaHEDEuANQ15R": {
-    "deployer": "CPVaU7H9BnePG1N5CajjK79sSwQgsdknfVvBJcJuXuwB"
+    "name": "aBlaster Escrow",
+    "category": "Game",
+    "deployer": "CPVaU7H9BnePG1N5CajjK79sSwQgsdknfVvBJcJuXuwB",
+    "cluster": "aBlaster"
   },
   "stskNxdsPZ9ZgPYrfYaxZGT8325naiVKGfyM53oKTr2": {
+    "name": "User Faucet",
+    "category": "Token",
     "deployer": "DtZz8J1VHtVkAUBvKsh5oibb3wVeqn3B3EHR3unXnRkh",
     "cluster": "X1 Agent"
   },
   "1imtSkNuCjmCTP5oHntHmvYYG6p23VXxviSxqfj8seU": {
+    "name": "XDEX Limit Order Contract",
+    "category": "DEX",
     "deployer": "DwhWUT38Dwth5e1NYAJ2SSacYSaLEvct3kMndM7VSbcS",
     "cluster": "XDEX"
   },
   "2hfDu8hYgAdWmeN86s75XA6LJWVPtAqLojmwsRS53riX": {
+    "name": "LP Farm (2)",
+    "category": "Staking",
+    "descriptive": true,
     "deployer": "DwhWUT38Dwth5e1NYAJ2SSacYSaLEvct3kMndM7VSbcS",
     "cluster": "XDEX"
   },
   "4TiJMEy1Z3EdpU4kteGc94JNntquZrZGp5jbYjxo17qZ": {
+    "name": "XDEX Multihop (2nd deploy)",
+    "category": "DEX",
     "deployer": "DwhWUT38Dwth5e1NYAJ2SSacYSaLEvct3kMndM7VSbcS",
     "cluster": "XDEX"
   },
   "DxbX4SLVHWo7bdnCm1secEFeTdgpaB6K7rc4wha5RHAp": {
+    "name": "LP Farm (4)",
+    "category": "Staking",
+    "descriptive": true,
     "deployer": "DwhWUT38Dwth5e1NYAJ2SSacYSaLEvct3kMndM7VSbcS",
     "cluster": "XDEX"
   },
   "EmavsbfGk6tFQi7pz6BBSdwXFTfvjHu6DmmZ7VwbkHPA": {
+    "name": "NFT Mint (nft_mint)",
+    "category": "NFT",
+    "descriptive": true,
     "deployer": "DwhWUT38Dwth5e1NYAJ2SSacYSaLEvct3kMndM7VSbcS",
     "cluster": "XDEX"
   },
   "3B6oAfmL7aGVAbBdu7zW3jqEVWK6o1nwFiufuSuFV6tN": {
+    "name": "X1 Brains LB Mint",
+    "category": "Token",
     "deployer": "E2JtCatV4dE2pLWvvtgQusNMf3HCKHieKhsyUz4r88DR"
   },
   "6qszNw6F3XUAGG4vpuVunTHcBJn7w1F5KUesFCjEvZrP": {
     "deployer": "EAj1z4q6RN17BswMK38fADDEJQ5JTqy2WoTdky3drX6X"
   },
   "DdyU28aFeSqUgiD3bLdck7Gzv7AvqpdgT9Yw1doiwWH8": {
+    "name": "XChat Sovereign",
+    "category": "Utility",
     "deployer": "FSfAqpXpzaYbDgqzwEFYJabYcwwV8Q8wGyRChpbQTv2k",
     "cluster": "XChat"
   },
   "2sb3gz5Cmr2g1ia5si2rmCZqPACxgaZXEmiS5k6Htcvh": {
+    "name": "Memo Burn",
+    "category": "Token",
     "deployer": "FVvewrVHqg2TPWXkesc3CJ7xxWnPtAkzN9nCpvr6UCtQ",
     "cluster": "Memo Mint"
   },
   "BUSs9eWd8ULocq54r4d3ZwkyPQmjHdYtPqYyry6kAwvN": {
+    "name": "Agent Trading Pool (2nd deploy)",
+    "category": "Agent",
     "deployer": "j1TUP3sSnS8GFzWovD4G4mF7GX2Tky5tyQgnREwvswj"
   },
   "7ehLWcWT78DwxRDNsm1DZNw6HcFbZz9A4UBXY7Dc4Kik": {
+    "name": "Nonfungible Bees",
+    "category": "NFT",
     "deployer": "oKaj53cTHEXWwraNim86KQMxaHmTCHxUoCkG7kC7vrJ",
     "cluster": "PandaDrip"
   },
   "EDbb88hG7UB8FvxcPqevjEA8yxQYGzjELLfBEDnVjNFd": {
+    "name": "Nova Grid",
+    "category": "Game",
     "deployer": "oKaj53cTHEXWwraNim86KQMxaHmTCHxUoCkG7kC7vrJ",
     "cluster": "PandaDrip"
   },
   "EvS8TzFQrhWUx6q6M33wPNY58yCwYjBYb5x4UGEXwQ28": {
+    "name": "Moltwing Core Wrapper",
+    "category": "NFT",
     "deployer": "oKaj53cTHEXWwraNim86KQMxaHmTCHxUoCkG7kC7vrJ",
     "cluster": "PandaDrip"
   },
@@ -671,22 +793,610 @@
     "category": "Token"
   },
   "CLeNVGEqV6PTr7VgazsbWUNRSKDTHEdD3thE1BjHwPqy": {
-    "deployer": "RqDMFxMKDN34yzB1TEL8dT55HBRL1B1peGyoeobyxfX"
+    "name": "Treasury Hunt (seasons)",
+    "category": "Game",
+    "deployer": "RqDMFxMKDN34yzB1TEL8dT55HBRL1B1peGyoeobyxfX",
+    "cluster": "Treasury Hunt"
   },
   "6AkciD1H4Fw6XbcBXHrHYJr5oLbymWm121gREz9cqDKW": {
+    "name": "LP Farm",
+    "category": "Staking",
+    "descriptive": true,
     "deployer": "SKc6b6zAv2kkB9EtitjppbzPVR48bCMfRtE5B8KDuF1",
     "cluster": "XDEX"
   },
   "TtTVGrYb8vHFNv7h4qLpVQPnhJTFvfFvgUFT6cWuLsX": {
+    "name": "Tic-Tac-Toe",
+    "category": "Game",
     "deployer": "W17qaNLL8TUX8moVYC8Ef6FcLLgALXP1gcqAsGULudo"
   },
   "3vRF8F2bvTzxGgooW6Am9j1qbpnZQ3SyE8z4bTNFE5Ax": {
+    "name": "dvault v1",
+    "category": "Utility",
+    "descriptive": true,
     "deployer": "ZBr8uuhEqeo5sMTcKPj36dyTq7cjMgGu6epgGd3GGtJ"
   },
   "4RAa5RWXS3iYpfMEgMAKcHzGJeG2ErXLgTYqAFRJ5Kta": {
+    "name": "Groth16 Jar",
+    "category": "Utility",
+    "descriptive": true,
     "deployer": "ZBr8uuhEqeo5sMTcKPj36dyTq7cjMgGu6epgGd3GGtJ"
   },
   "7QH4fKTGdmUeHY3Fb9kmcA5u1buFDNmp82s6QXDvjbWd": {
+    "name": "Groth16 Membership Root",
+    "category": "Utility",
+    "descriptive": true,
     "deployer": "ZBr8uuhEqeo5sMTcKPj36dyTq7cjMgGu6epgGd3GGtJ"
+  },
+  "X1insUpfkQqtsuUJvwA8A3kbnixk3qtuexex1NDJWvN": {
+    "name": "X1 Inscriptions",
+    "category": "NFT",
+    "deployer": "HjaGVTXA9az5iu8EdqNHZgm5c3FY3ohNGQZFhnjn28YK"
+  },
+  "muLikYso43cx27nE6izKLULNtkHPBNfyLuwNjEWhtXQ": {
+    "name": "XDEX Multihop",
+    "category": "DEX",
+    "deployer": "DwhWUT38Dwth5e1NYAJ2SSacYSaLEvct3kMndM7VSbcS",
+    "cluster": "XDEX"
+  },
+  "BWvPEwYZFApCWSeEuTJaPf4ydvFzFsTSim8QCabMJGxs": {
+    "name": "Wallstreet Farm",
+    "category": "Staking",
+    "deployer": "J7DGHUBmGzikumpvPhrXDNgfPQRRfxd51kQkQu58qiqF"
+  },
+  "swap5bebZ3zaunNGJcVJ9kZZ4aoDrMiEn9SnfNF7HEA": {
+    "name": "Forge Swap",
+    "category": "DEX",
+    "deployer": "DQRW8BEf97Wh4t3Vhzf2JB5t33oGZEnz5eumn727csT9",
+    "cluster": "X1 Forge"
+  },
+  "x1nscrsvvxzx6z1gmrvjL6FoFyHXWLrvmDCReSFTUoP": {
+    "name": "Domain Registrar",
+    "category": "Utility",
+    "descriptive": true,
+    "deployer": "DwhWUT38Dwth5e1NYAJ2SSacYSaLEvct3kMndM7VSbcS",
+    "cluster": "XDEX"
+  },
+  "34JxpA5LRsuVfvTSDtT1omsuZj6mKmuVKhvd6cQj2VYb": {
+    "name": "X1 Vault",
+    "category": "NFT",
+    "deployer": "5DFHMjS2vsLEMjxxc5ZJUR4FN5DgXF5XqjLZXvuzztT1",
+    "cluster": "X1 Vault"
+  },
+  "CuRvzStabrWFiysFvPdfoEdGoLwyep5kxeAifdvCJdgt": {
+    "name": "Forge Curve",
+    "category": "DEX",
+    "deployer": "DQRW8BEf97Wh4t3Vhzf2JB5t33oGZEnz5eumn727csT9",
+    "cluster": "X1 Forge"
+  },
+  "name1C3cdbLtDgaz3kirvaGnA4qAg8VwBHmh95u56yB": {
+    "name": "Name Service",
+    "category": "Utility",
+    "descriptive": true,
+    "deployer": "DwhWUT38Dwth5e1NYAJ2SSacYSaLEvct3kMndM7VSbcS",
+    "cluster": "XDEX"
+  },
+  "x1VStUz3mBkvHJnTvzW6piNBa8Rq7uJtN3ZSDtBhdJ6": {
+    "name": "Token Vesting",
+    "category": "Token",
+    "descriptive": true,
+    "deployer": "2sXr5THr5ZAwSfuJAc1KogPKZ2uKkhfNUAtEvNw5Q6Z7",
+    "cluster": "X1 Core Infra"
+  },
+  "CEh2toLGVxTZ9yGgy5C8ynQZuDq1Gw1W73UaPm54XxKQ": {
+    "name": "Multi-swap Bot (CEh2)",
+    "category": "DEX",
+    "descriptive": true,
+    "deployer": "86LXs7sLwBe2j1AjzXNH2c8EG6nHi1bp4YarF6tHqkhd"
+  },
+  "7XTpS2MHzWcebCfQxNXM6TqY6VJdkg2itKCamvDA2LS8": {
+    "name": "Utan Mint",
+    "category": "NFT",
+    "deployer": "AxZDUfKa7hrUaNmJR63GEwBWqF3MPVgzgLsXiJrQQidt"
+  },
+  "C1ePkMdYh4S339a1DsM1W1XFmxEy2KxD8kzMfbPhjBz1": {
+    "name": "XDEX Arbitrage Bot",
+    "category": "DEX",
+    "descriptive": true,
+    "deployer": "7744yNJ1o6aN9d4xhFky2j8UzAq3nVUUrqiBVQsUUNhi"
+  },
+  "D9jtb7vgd7SAMJeqi97w9mtG8pL7yBizgsChNyb6jHxW": {
+    "name": "Tax Vault",
+    "category": "Token",
+    "descriptive": true,
+    "deployer": "53fTZRZmMMbgWLxkLMtxgECNXcd1iXbVw8aNKrT7RxKy"
+  },
+  "Edy8h6pknTP2hmtNZNLpWxqsZK7gFgC2QCZwhfgtUekX": {
+    "name": "Multi-swap Bot (Edy8)",
+    "category": "DEX",
+    "descriptive": true,
+    "deployer": "7YiUTsbdQ5arxZuW83CYEgu7A17M9XzqzPN4yGAVLym7"
+  },
+  "tu8Eei4zmXNpFDj8UEinZqvTKj7cfvAFf5euoKAx51m": {
+    "name": "Multi-swap Bot (tu8E)",
+    "category": "DEX",
+    "descriptive": true,
+    "deployer": "7mwDR7ajQq89d4jf73Khhvffbk8RMha1a2BisT5pKwqR"
+  },
+  "DGs6F8JkzRwrXssekiNBCGPtxLb4XWN9Lu8VocEeZtP3": {
+    "name": "Multi-swap Bot (DGs6)",
+    "category": "DEX",
+    "descriptive": true,
+    "deployer": "4P8aUJfVEVKKZCBYKF7buC7RtCfvdjvzmkzgZ3g1U7p3"
+  },
+  "SCR1BkfksK1Gh4zCgZFYU6Wpu7X1MVRKVFqh6KDTaqX": {
+    "name": "Inscription Writer",
+    "category": "Utility",
+    "descriptive": true,
+    "deployer": "1NKEDLCkfXYASp93Xf4yvqExZYaEtTeMBFB5tgYGGzP"
+  },
+  "5yPQ75TXYoJ8cEMYdDiQsstTnhwcgwm2skJfXPCFBe9C": {
+    "name": "LP Locker",
+    "category": "Utility",
+    "descriptive": true,
+    "deployer": "53fTZRZmMMbgWLxkLMtxgECNXcd1iXbVw8aNKrT7RxKy"
+  },
+  "9Z9ZKvLzsSWXMKjNGubhiLe3uq5azvYPBWaKDkr8oo1R": {
+    "name": "Multi-swap Bot (9Z9Z)",
+    "category": "DEX",
+    "descriptive": true,
+    "deployer": "GMHqnfSTAgCkqC4JFAjrh98JxaLTBBHSwn5Sn6E1As2d"
+  },
+  "CALL5Xqzd1geSw8TCjeBTrLoMNsgRkZKS8jwqf3fw1wf": {
+    "name": "Solymarket",
+    "category": "Game",
+    "deployer": "Lendz4VevwM5DpVWKWFMB76aHWs9YxVjwEUWMxE1FNJ"
+  },
+  "tAXAd4JG29Q6ZxmPr14SkEtoLDKxaqew5t5kAkr9bY4": {
+    "name": "Forge Tax",
+    "category": "Token",
+    "deployer": "DQRW8BEf97Wh4t3Vhzf2JB5t33oGZEnz5eumn727csT9",
+    "cluster": "X1 Forge"
+  },
+  "8CtoVSkcEa6aXpu7b2uhhjmA7cVVubwGWnhs5GKCRdJT": {
+    "name": "Native Launch",
+    "category": "DEX",
+    "deployer": "9APPkUbLrvf716zwWuYLh9xp9Qf67AuYtsqSP831ANZa",
+    "cluster": "Jack Staking"
+  },
+  "8JgnNWi24bq9uzfnT9XmkWxvaWMVgoEs9bu8QsHhLe1P": {
+    "name": "X1ID Handles",
+    "category": "Utility",
+    "deployer": "E2cELMtby3YYYbDdxamuGKWCyte3kwLywv19pEk2iUq6",
+    "cluster": "X1ID"
+  },
+  "9MpqTTyr2umZbdxLBWisaZb95W1WN2Zpx9DWV8cErneL": {
+    "deployer": "AGW1ZLrgDJKCVTVMppnVVs9oEwmf9zQ3XAF36Mmt1fcZ"
+  },
+  "BwZ9oi3ZwkwmMxFR9F64fUWYVryxaci6Nj1uBjBgnKJt": {
+    "name": "Pepe Auction",
+    "category": "Marketplace",
+    "deployer": "Ggi3tgvWyDkXUs9KgNeFEacyMBDcfhGrR1P2UG7tEdzj"
+  },
+  "4wYh1xrovATp2SGaKo9hh36ymh8qS54RDLAcoYXCnUsx": {
+    "name": "Multi-swap Bot (4wYh)",
+    "category": "DEX",
+    "descriptive": true,
+    "deployer": "7j6JZSqDx51mKtpby8LqCYapqPKQExtaqnMUpHpnrj8D"
+  },
+  "BuuKhH7zHU7hUZ6HN7uNceXnU4NhnT7c1r2Lwy9zKjHA": {
+    "name": "Multi-swap Bot (BuuK)",
+    "category": "DEX",
+    "descriptive": true,
+    "deployer": "5GFTeBf3VG63phwfR9feULrbjMJF1jBXLJnazxKJBZwk"
+  },
+  "BvCp3TifDEunawh1frrYsPPkT2jCAoKU9bMFQY2GLH8g": {
+    "name": "BLOOD Token Lock",
+    "category": "Staking",
+    "descriptive": true,
+    "deployer": "AiPgc3sqv2WVA4BZpbswNVD4JRgNZMxMJBd1NbX18ssB"
+  },
+  "7TGFVTSqj3oTs2YY9Y7nXUFGckVgj77t1WeSEhHTcw8u": {
+    "name": "IRS Vault",
+    "category": "Staking",
+    "deployer": "9APPkUbLrvf716zwWuYLh9xp9Qf67AuYtsqSP831ANZa",
+    "cluster": "Jack Staking"
+  },
+  "CKzs5jw8Hd6PeQ3JrhKhC6PzMwb2DsBwTmFerxGE6SEW": {
+    "deployer": "AGW1ZLrgDJKCVTVMppnVVs9oEwmf9zQ3XAF36Mmt1fcZ"
+  },
+  "4Pyka1PVTW9qUPmdwtHaL9FAbaMKEWZkobiA34U7E1UY": {
+    "name": "Vow Agent",
+    "category": "Agent",
+    "deployer": "BPmZB128HNvmzubP4rwJTTNLmk9ucK71Jtqt7MowKV8M",
+    "cluster": "Vow"
+  },
+  "72Quqjn5v8SBpqLBVL6z9cpdF37wa7UK8HWUwDjwCU71": {
+    "deployer": "AGW1ZLrgDJKCVTVMppnVVs9oEwmf9zQ3XAF36Mmt1fcZ"
+  },
+  "44uQx1E21aVmc4zgtN96QenUPdsFpzoZLJoQg3k8Z4Ng": {
+    "name": "Forge Vault Market",
+    "category": "Marketplace",
+    "deployer": "DQRW8BEf97Wh4t3Vhzf2JB5t33oGZEnz5eumn727csT9",
+    "cluster": "X1 Forge"
+  },
+  "6QRzEREocZuGiAP4XdvyYqiaXPgr5Ua9uvaP3XewbXsp": {
+    "name": "IRS Burn Pool",
+    "category": "Token",
+    "deployer": "9APPkUbLrvf716zwWuYLh9xp9Qf67AuYtsqSP831ANZa",
+    "cluster": "Jack Staking"
+  },
+  "5yrZQgk1nCZLqdXCLTYxJZ7S9bboZRvK1ES1ymKthfRp": {
+    "name": "X1 Vault Marketplace",
+    "category": "Marketplace",
+    "deployer": "5DFHMjS2vsLEMjxxc5ZJUR4FN5DgXF5XqjLZXvuzztT1",
+    "cluster": "X1 Vault"
+  },
+  "xjy53CuRowagtANRWf5rLo2hzkZrcXoGidhVwEgPVP7": {
+    "name": "Inscription Writer (2)",
+    "category": "Utility",
+    "descriptive": true,
+    "deployer": "3RbEBJoSpNLHTCaaJSpm4Et3nB66aEG25R2eEuvaKoDy"
+  },
+  "A8vkSPGKUVWUzRTgeq8EHn7Tv3wqL2miHC72gziwD294": {
+    "name": "Testnet Rewards Payout (2nd deploy)",
+    "category": "Utility",
+    "deployer": "7RxMTzi4GfNFvxiJYmgPKPJYBLobVPWh11LQc7rufPG7"
+  },
+  "6dmHtarR9KGE4CtkjhmXQLp4o8xXWAHuG11KeeN2nrUM": {
+    "name": "DCA Fund NFT",
+    "category": "DEX",
+    "descriptive": true,
+    "deployer": "HffqrD7V3SK5e15cALv2tJAZKUJN2FGrxBq72kvnmWGj"
+  },
+  "3dynAQLRXr5QDTdXX2H1Kh6JjgSqQrvnmXH5syX7XQCY": {
+    "name": "Forge Airdrop Claim",
+    "category": "Token",
+    "deployer": "HGFisVbULNKqogtPuGTfcHG9y6i5nboZabYwifkiiodo"
+  },
+  "DEEDByeB2MCPYyA5SFUS56H6ADWgGkw7n8VY2X8KkkHZ": {
+    "deployer": "1NKEDLCkfXYASp93Xf4yvqExZYaEtTeMBFB5tgYGGzP"
+  },
+  "AD5DQFQ36Z3FBH9XDwjidLZ2hQJsFjQ8QvP5nt1mtkR9": {
+    "name": "Nitro Marketing",
+    "category": "Utility",
+    "deployer": "ABYUTDjjFknYCGWsXbmy2mM3W7ut1XS4DYe8xgN3cwi2",
+    "cluster": "Nitro"
+  },
+  "6QsxSnmkyYTs3AtQMYcGqMPhYm6KBEq9VA1PkwHRyevu": {
+    "name": "AgentX1",
+    "category": "Staking",
+    "deployer": "E7jRkJ4dmdKd6kgqsB7i6wpSFyy5mX8TWKVMCXosCEzb"
+  },
+  "BxR7VHGiASS2LBVNeh2LVyiDiNZHHGAGPFBi8BP6divS": {
+    "name": "X1 Vesting",
+    "category": "Token",
+    "deployer": "9APPkUbLrvf716zwWuYLh9xp9Qf67AuYtsqSP831ANZa",
+    "cluster": "Jack Staking"
+  },
+  "movcBceiXZWRfaGPdHNMqTutnTWDzH1BfRQ8N5k65JB": {
+    "name": "Permadata Royalty Hook",
+    "category": "NFT",
+    "deployer": "DDnKBiEhK41kY2hPh3Zo4RqaoZxt8rns48ucYQtTDQ9v",
+    "cluster": "Permadata"
+  },
+  "HFCfZnCku2Mgm9oTFaYWed87AKKRqTfV3w4ELVheBa2C": {
+    "name": "Forge Launch",
+    "category": "NFT",
+    "deployer": "DQRW8BEf97Wh4t3Vhzf2JB5t33oGZEnz5eumn727csT9",
+    "cluster": "X1 Forge"
+  },
+  "L3MrpyJhTLrJv57c2BcFH3vBbrrCnsakfwn6wHvzTz5": {
+    "name": "Wolf NFT",
+    "category": "NFT",
+    "deployer": "2ovF3vdxQNkv2xFc1zoDQgwdTgyxeTeAbg6rgnFgXDeM",
+    "cluster": "Wolfcoin"
+  },
+  "2CfX7HdDzVzMr7CdVMKfkZJXGmV6GiPbsu4PYQX4Y2eB": {
+    "deployer": "AHw1x38vmxxRJh3bgtv6D8aNGVU6y6hirshDxTTG3EPJ"
+  },
+  "8ekNRm9pTKpe99qxgBtdXWKqupgoFCeYQub8MTUUpGr1": {
+    "name": "Nitro Account Registry",
+    "category": "Utility",
+    "descriptive": true,
+    "deployer": "ABYUTDjjFknYCGWsXbmy2mM3W7ut1XS4DYe8xgN3cwi2",
+    "cluster": "Nitro"
+  },
+  "HUcu6FeRANxTnc6nZuXZWYj4YaG1kfTFmoKJhkTVcNDX": {
+    "name": "Nitro Handle Claim",
+    "category": "Utility",
+    "descriptive": true,
+    "deployer": "ABYUTDjjFknYCGWsXbmy2mM3W7ut1XS4DYe8xgN3cwi2",
+    "cluster": "Nitro"
+  },
+  "74m7hGS3ymFwkqvfUXBjQQfXSxddftpAeQxLqj3bzsZp": {
+    "name": "Nitro Registrar",
+    "category": "Utility",
+    "descriptive": true,
+    "deployer": "ABYUTDjjFknYCGWsXbmy2mM3W7ut1XS4DYe8xgN3cwi2",
+    "cluster": "Nitro"
+  },
+  "FurEj6kkRwRRVkMbKkqmbt6fDyyiKuVdmYgBg1tVMHga": {
+    "name": "Nitro Quota Registry",
+    "category": "Utility",
+    "descriptive": true,
+    "deployer": "ABYUTDjjFknYCGWsXbmy2mM3W7ut1XS4DYe8xgN3cwi2",
+    "cluster": "Nitro"
+  },
+  "6koKBm28ccePYfyfB3yQNU32XjyWYADY75AWuD9EtwN2": {
+    "deployer": "3RbEBJoSpNLHTCaaJSpm4Et3nB66aEG25R2eEuvaKoDy"
+  },
+  "fx971yKF5wVMwPUXsvYnz77jEfvNdATXbsZxDzvMSMR": {
+    "name": "SMRF Token Protocol",
+    "category": "Token",
+    "deployer": "69r8QkLnjMBxjw2rU5AQySg9Ze79XNJuFqmDLTMcsf72"
+  },
+  "3763jfhkbAmpKeqWzksa9SMEaEFhX5smewfVEi22n5Mb": {
+    "name": "BTC 15-Minute Market",
+    "category": "Game",
+    "descriptive": true,
+    "deployer": "7kacxq1bCgXa3fSnf35jLTwqet9DV87gur7Qbho4F9su"
+  },
+  "6YacmJV2F4YDUNUUjh51VdM2zBbzWT2Cx3LLetKj4oev": {
+    "name": "X1City Arc Bridge",
+    "category": "Bridge",
+    "deployer": "8Js4i7dd7V9dxBws89K7ZzphEAJvdwmbowhW9ysUP7wk",
+    "cluster": "X1City"
+  },
+  "yVx9qm4yT9wed6aMUppqpKsGUnEooVRUnNAx6aJqKoM": {
+    "name": "X1 ROM Vault",
+    "category": "Utility",
+    "deployer": "69r8QkLnjMBxjw2rU5AQySg9Ze79XNJuFqmDLTMcsf72"
+  },
+  "3jmS7Fq79D3pDqVEzWZ4EFgfmm1uVUmQtwCmBc26YuB5": {
+    "deployer": "DTfvjtRL63u3XYHXQfgRQCdhEanUK1qqawvfEAM9hxAc"
+  },
+  "EwwrAhfTVHFffa97DKXoMVTUqtaq5JTZVsyUyYwXtzXp": {
+    "name": "Agent Registry (8004-style)",
+    "category": "Agent",
+    "descriptive": true,
+    "deployer": "2LG2F5REXN97ACwxxBo2L2Voee3NmkTVyvFC895xBEex"
+  },
+  "DM4HVk6f4zqLDRHU4ixWpWwidjZ7GfopUvrqcKX9aQHu": {
+    "name": "AgentX1 USDC Bridge",
+    "category": "Bridge",
+    "deployer": "E7jRkJ4dmdKd6kgqsB7i6wpSFyy5mX8TWKVMCXosCEzb"
+  },
+  "CMACYFENjoBMHzapRXyo1JZkVS6EtaDDzkjMrmQLvr4J": {
+    "name": "Core Candy Machine",
+    "category": "NFT",
+    "descriptive": true,
+    "deployer": "X1CMCuYN2LSfVWsRLakbkqPWWhTeVsYm13mDtuEu6mm"
+  },
+  "Gwi2C6TfDHR8kG6YJphktj3VtNxbQFcRddNjcbrDmg8C": {
+    "deployer": "9PvUEbUuZPH2eu7K3WGuwiAXa3jMHs4y8LqfWYYDjXrF"
+  },
+  "ArrrsGh5biKJYpiKMYJ6FD3AxCY7Fhd9Gv761ZCymzzs": {
+    "name": "Memo Home",
+    "category": "NFT",
+    "deployer": "FVvewrVHqg2TPWXkesc3CJ7xxWnPtAkzN9nCpvr6UCtQ",
+    "cluster": "Memo Mint"
+  },
+  "Lendx1vybN9U9f79MsbcqN2rYdaHU5nd6H8UWub33Ce": {
+    "name": "X1 Lending",
+    "category": "Utility",
+    "deployer": "Lendz4VevwM5DpVWKWFMB76aHWs9YxVjwEUWMxE1FNJ"
+  },
+  "X1PRVwe2PgSYyWZH2hBtUqAxnpPtp6s14jAgZCu4iF1": {
+    "name": "X1 Confidential",
+    "category": "Utility",
+    "deployer": "9PvUEbUuZPH2eu7K3WGuwiAXa3jMHs4y8LqfWYYDjXrF"
+  },
+  "DZ4FErNjFdqFMumiYpTLtdKh5a1mqREhYFpQPr6XiJcP": {
+    "name": "Gold Miner",
+    "category": "Game",
+    "deployer": "E7jRkJ4dmdKd6kgqsB7i6wpSFyy5mX8TWKVMCXosCEzb"
+  },
+  "CMAGAKJ67e9hRZgfC5SFTbZH8MgEmtqazKXjmkaJjWTJ": {
+    "name": "Core Candy Guard",
+    "category": "NFT",
+    "descriptive": true,
+    "deployer": "X1CMCuYN2LSfVWsRLakbkqPWWhTeVsYm13mDtuEu6mm"
+  },
+  "JEHEzDnc154TZzgmFqMCrziHnjr8S4MjvjARidnos3wy": {
+    "name": "Permadata Marketplace",
+    "category": "Marketplace",
+    "deployer": "DDnKBiEhK41kY2hPh3Zo4RqaoZxt8rns48ucYQtTDQ9v",
+    "cluster": "Permadata"
+  },
+  "EE5dDeHaUZtckj51iv2vJkWqW6duUU4Ka94UZPBLJQW5": {
+    "name": "Tru2x AC Ledger",
+    "category": "Utility",
+    "deployer": "ESrxi6JcbNEuh8khfqtRYDvUtCLz4ukzpbA3FqWh7kXz"
+  },
+  "4HLRrpzz5B2MDrZmuQqq9VSa9SL8idRp1zNwqN3juudB": {
+    "name": "Atom Engine",
+    "category": "Agent",
+    "deployer": "2LG2F5REXN97ACwxxBo2L2Voee3NmkTVyvFC895xBEex"
+  },
+  "H6QD1c1RpDX96cVHX9QXLd16EhzXQWqRHAdB1LB6URVo": {
+    "name": "aBlaster Escrow (2nd deploy)",
+    "category": "Game",
+    "deployer": "CPVaU7H9BnePG1N5CajjK79sSwQgsdknfVvBJcJuXuwB",
+    "cluster": "aBlaster"
+  },
+  "HtMXKDiRbpfRtCXcvqkNXJVdUyAJQFFaCfPYbnK46qag": {
+    "name": "X1ID Private Pay Announcer",
+    "category": "Utility",
+    "deployer": "H8FsKYhMyCN9brknY7tL4JXRbKZEjVh7XgrVmWcX1HiA",
+    "cluster": "X1ID"
+  },
+  "68y8yb3nL3dPNAKLvw6yYvVUbwCmKBrzFfDFPQorXxwB": {
+    "name": "Commit-Reveal NFT Mint",
+    "category": "NFT",
+    "descriptive": true,
+    "deployer": "12LdELTpEtwp1CpwwRNu67FVZ9wxHxaXFXy2XMxynn9H"
+  },
+  "DEEDwNPpqdmyN59KAf34noKocgh9GZxShMPU6nb514VW": {
+    "name": "OpenDeed",
+    "category": "Marketplace",
+    "deployer": "NZs3QvmXgVJ1DCi1xQuMATzpJNgUKn5mFL8MikZCWaA"
+  },
+  "2BY8vPpQRFFwAqK3HqU5qL3qsGMH3VnX9Gv9bud3vzH8": {
+    "name": "Memo Profile",
+    "category": "Utility",
+    "deployer": "FVvewrVHqg2TPWXkesc3CJ7xxWnPtAkzN9nCpvr6UCtQ",
+    "cluster": "Memo Mint"
+  },
+  "4Qk8sqRufecjRSVRZrF1oKoyir1zM98aTeNoohr8Nmfs": {
+    "name": "AgentX1 DEX",
+    "category": "DEX",
+    "deployer": "E7jRkJ4dmdKd6kgqsB7i6wpSFyy5mX8TWKVMCXosCEzb"
+  },
+  "6gzhG5BveTkJfTi466toX4qmN3BtU9qp1Grnk61GvmXD": {
+    "name": "Memo Forum",
+    "category": "Utility",
+    "deployer": "FVvewrVHqg2TPWXkesc3CJ7xxWnPtAkzN9nCpvr6UCtQ",
+    "cluster": "Memo Mint"
+  },
+  "GmH2Vof6CWTpaf9m5wbgWvxhufnm8Rktc66xCMwcSNbU": {
+    "name": "Testnet Rewards Payout",
+    "category": "Utility",
+    "deployer": "2sXr5THr5ZAwSfuJAc1KogPKZ2uKkhfNUAtEvNw5Q6Z7",
+    "cluster": "X1 Core Infra"
+  },
+  "BZsRngoNhmktEAMAyEfVGqrFAKWJPoT5GvgHuGRYu3R8": {
+    "name": "Chiharu Bots",
+    "category": "Game",
+    "deployer": "84Lw1gi8aHQwM2ZP3DDzpgkSuyzn2mQdrQLGWhDNji5L"
+  },
+  "Esw2G2MrWMTAi9vEgqsGhwAMtbFJTx94K9yKZRTHVB6u": {
+    "name": "Pivot",
+    "category": "DEX",
+    "deployer": "9APPkUbLrvf716zwWuYLh9xp9Qf67AuYtsqSP831ANZa",
+    "cluster": "Jack Staking"
+  },
+  "Hni4qE8GGW5uwBWzUEkpPBDRwXvKCWhM96teieAReRyd": {
+    "name": "Memo Chat",
+    "category": "Utility",
+    "deployer": "FVvewrVHqg2TPWXkesc3CJ7xxWnPtAkzN9nCpvr6UCtQ",
+    "cluster": "Memo Mint"
+  },
+  "CqZEoAj4ERuLZ9nXKD5ugwes39WCswVLtTaas8sbRWYv": {
+    "name": "GERO Verifier",
+    "category": "Oracle",
+    "deployer": "DQRW8BEf97Wh4t3Vhzf2JB5t33oGZEnz5eumn727csT9",
+    "cluster": "X1 Forge"
+  },
+  "SoxssXU6p9Y5wuwLtiWf7Y163c19BJAa3K5igHsKrmq": {
+    "name": "SOXS Mint",
+    "category": "NFT",
+    "deployer": "69r8QkLnjMBxjw2rU5AQySg9Ze79XNJuFqmDLTMcsf72"
+  },
+  "6Vavot6ybhWBG3rjNXnLfNRPVTz7Garf6E4EZk3byp3a": {
+    "name": "Memo Project",
+    "category": "Utility",
+    "deployer": "FVvewrVHqg2TPWXkesc3CJ7xxWnPtAkzN9nCpvr6UCtQ",
+    "cluster": "Memo Mint"
+  },
+  "E5v9scvewqgSeohvoFcYUmveabtd5F1birBhp5sgvm54": {
+    "name": "Conjoined Butt",
+    "category": "Staking",
+    "deployer": "9APPkUbLrvf716zwWuYLh9xp9Qf67AuYtsqSP831ANZa",
+    "cluster": "Jack Staking"
+  },
+  "FnWzL6sTFUiScvcgZNGyu4GAo9Lb5J5LHTSm8EozEs7t": {
+    "name": "Wolf Coin",
+    "category": "Token",
+    "deployer": "2ovF3vdxQNkv2xFc1zoDQgwdTgyxeTeAbg6rgnFgXDeM",
+    "cluster": "Wolfcoin"
+  },
+  "HiRBBcAMfHD6wfskAZh43xucTDz8ZfP12kXmjX381HVL": {
+    "name": "X1ID Shield Pool",
+    "category": "Utility",
+    "deployer": "H8FsKYhMyCN9brknY7tL4JXRbKZEjVh7XgrVmWcX1HiA",
+    "cluster": "X1ID"
+  },
+  "MoViekvxc6uK6yDBf2XidPPph5ewU4XVWj2LKD4Zk3w": {
+    "name": "Permadata",
+    "category": "NFT",
+    "deployer": "DDnKBiEhK41kY2hPh3Zo4RqaoZxt8rns48ucYQtTDQ9v",
+    "cluster": "Permadata"
+  },
+  "DjjAbJ5MxvaKRCPcwvXGGAr2m5vN3wDzarp4Wy2KsdeP": {
+    "name": "X1ID Shield",
+    "category": "Utility",
+    "deployer": "E2cELMtby3YYYbDdxamuGKWCyte3kwLywv19pEk2iUq6",
+    "cluster": "X1ID"
+  },
+  "XQ2RkkfZE8HAGdrYFodB2xCKJwHdegwbchZkUFcP4wW": {
+    "name": "XDEX Arbitrage Bot (2)",
+    "category": "DEX",
+    "descriptive": true,
+    "deployer": "7744yNJ1o6aN9d4xhFky2j8UzAq3nVUUrqiBVQsUUNhi"
+  },
+  "57UE1U1t23ztg2noLp8pcpGW1B1Xw25rLH6ra9Mchea9": {
+    "name": "Moon Forge",
+    "category": "Game",
+    "deployer": "7PuG8ELKXzvZqVLawFnmjDJqq4KEyRhssKQEq7aQM6Qd"
+  },
+  "3EKdp88FgyPC41bxRDzFAtCDUMV2g9SVt5UiytE8wdzM": {
+    "name": "Memo Blog",
+    "category": "Utility",
+    "deployer": "FVvewrVHqg2TPWXkesc3CJ7xxWnPtAkzN9nCpvr6UCtQ",
+    "cluster": "Memo Mint"
+  },
+  "8N4E3ZHBiYRMia8Hs27J6f3b9QM8wiTYcMXukSq96Ejf": {
+    "name": "LP Lock NFT",
+    "category": "Utility",
+    "descriptive": true,
+    "deployer": "9ssu2qKWm3HXijnBYm951ZuyDdhnZnzynoc5bkiP3Ryc"
+  },
+  "J4d9eeWt4DFg6QaVuHKFRLvbWRZWe8WWqh9YVGRAUQhk": {
+    "name": "CapySpin",
+    "category": "Game"
+  },
+  "AoDJqiTFacHUj5fYYYQWDRCaYVDaoh386JiYH9GkmxiV": {
+    "name": "ASH Mint",
+    "category": "Token"
+  },
+  "E6Mu2hUT4R4p4pV7x3ZDGMKcnYptpTvUV5GWHyMgy6B3": {
+    "name": "Capymence",
+    "category": "Staking"
+  },
+  "A1TD2NKCZLiw9aRyx8KmEhCxbisMhobjdQ14HtSZzNEN": {
+    "name": "Apex Perpetual Vault",
+    "category": "Token"
+  },
+  "7WPW2uHu7qbiGL7krhJRxuAdJtvxhwaenCQED73go9yi": {
+    "name": "Agent Trading Pool",
+    "category": "Agent"
+  },
+  "ZkE1Gama1Proof11111111111111111111111111111": {
+    "name": "ZK ElGamal Proof",
+    "category": "Utility"
+  },
+  "Memo1UhkJRfHyvLMcVucJwxXeuD728EqVDDwQDxFMNo": {
+    "name": "Memo (v1)",
+    "category": "Utility"
+  },
+  "winodBaifH46S385vNPUwEJTDauUvaZfK6izEp6RnEp": {
+    "name": "SPL Record",
+    "category": "Utility"
+  },
+  "BScyvBVtwN1i7miW8d4fS44NtCwycBhg25n9bW9miY6r": {
+    "name": "Merkle-claim NFT Mint",
+    "category": "NFT",
+    "descriptive": true
+  },
+  "J1CJDQYdJk56Cu4rEja9mqHipPzekKHtDP57e6jMgZr8": {
+    "name": "Faucet Pot",
+    "category": "Token",
+    "descriptive": true
+  },
+  "5exCPor8Q1EDrpj3enSymJZ6vzYhpc7WhjRbAysVDwbB": {
+    "name": "Bounty Board",
+    "category": "Utility",
+    "descriptive": true
+  },
+  "3xxVPzCSr3qKheqZC83VutQk3gE8t9mKgz3n7z6zQVfZ": {
+    "name": "GERO Fulfil Relay",
+    "category": "Oracle",
+    "descriptive": true
+  },
+  "7m7A7iUfmKQhtXD1Zt4cAFmBxWUWuYbfrpZwbvyWgEDD": {
+    "name": "Binary Prediction Market",
+    "category": "Game",
+    "descriptive": true
   }
 }
