@@ -67,57 +67,62 @@ function deployerOf(p) {
   return typeof d === "string" && d ? d : null;
 }
 
+const PAGE_SIZE = 200; // API max page size
 const SOLO_KEY = "__solo__";
 const SOLO_LABEL = "Solo / Unknown deployer";
 
-// Group rows by deployer address. Each group is labelled with the cluster
-// name if that deployer has one (most common cluster among its programs),
-// otherwise a shortened address. Groups are ordered by total activity
-// (TX 30D, then TX 24h as tiebreak). Deployers with a single program and
-// programs with no deployer land in a final "Solo / Unknown deployer"
-// section. Rows keep the table's current sort within a group.
-function groupByDeployer(rows) {
+// Group rows by deployer ADDRESS (never by cluster label). `portfolios` is the
+// deployer → programs map built from the full program list, so whether a
+// deployer is "solo" depends on everything it deployed, not on which rows
+// survive the current filters or fit on the fetched page. A deployer with 2+
+// programs always forms its own group, labelled with its cluster name if it
+// has one (most common cluster across all its programs), otherwise the
+// shortened address. Only single-program deployers and programs with no
+// deployer land in the final "Solo / Unknown deployer" section. Groups are
+// ordered by total activity of their visible rows (TX 30D, then TX 24h);
+// rows keep the table's current sort within a group.
+function groupByDeployer(rows, portfolios) {
   const groups = new Map();
-  const add = (key, p) => {
-    if (!groups.has(key)) groups.set(key, { key, rows: [], tx30d: 0, tx24h: 0, clusters: new Map() });
-    const g = groups.get(key);
+  const solo = { key: SOLO_KEY, label: SOLO_LABEL, rows: [], tx30d: 0, tx24h: 0 };
+  for (const p of rows) {
+    const d = deployerOf(p);
+    const total = d ? (portfolios.get(d) || []).length : 0;
+    let g = solo;
+    if (total >= 2) {
+      if (!groups.has(d)) groups.set(d, { key: d, title: d, total, rows: [], tx30d: 0, tx24h: 0 });
+      g = groups.get(d);
+    }
     g.rows.push(p);
     g.tx30d += Number(p.tx_count_30d) || 0;
     g.tx24h += Number(p.tx_count_24h) || 0;
-    const c = clusterOf(p);
-    if (c) g.clusters.set(c, (g.clusters.get(c) || 0) + 1);
-  };
-  for (const p of rows) add(deployerOf(p) || SOLO_KEY, p);
+  }
 
-  // Fold single-program deployers into the solo section, preserving the
-  // table's sort order among them.
-  const solo = { key: SOLO_KEY, label: SOLO_LABEL, rows: [], tx30d: 0, tx24h: 0 };
-  const out = [];
-  for (const g of groups.values()) {
-    if (g.key === SOLO_KEY || g.rows.length < 2) {
-      for (const p of g.rows) solo.rows.push(p);
-      solo.tx30d += g.tx30d;
-      solo.tx24h += g.tx24h;
-      continue;
+  const out = [...groups.values()];
+  const labelUse = new Map();
+  for (const g of out) {
+    const clusters = new Map();
+    for (const e of portfolios.get(g.key)) {
+      if (e.cluster) clusters.set(e.cluster, (clusters.get(e.cluster) || 0) + 1);
     }
-    const top = [...g.clusters.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0];
-    g.label = top ? top[0] : `${g.key.slice(0, 8)}…`;
-    g.title = g.key;
-    out.push(g);
+    const top = [...clusters.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0];
+    g.cluster = top ? top[0] : null;
+    g.label = g.cluster || `${g.key.slice(0, 8)}…`;
+    labelUse.set(g.label, (labelUse.get(g.label) || 0) + 1);
+  }
+  // Two deployer wallets can share a cluster name; keep them as separate
+  // groups and append the short address so the headers are distinguishable.
+  for (const g of out) {
+    if (g.cluster && labelUse.get(g.label) > 1) g.label = `${g.cluster} · ${g.key.slice(0, 8)}…`;
   }
   out.sort((a, b) => b.tx30d - a.tx30d || b.tx24h - a.tx24h || a.label.localeCompare(b.label));
-  if (solo.rows.length) {
-    const order = new Map(rows.map((p, i) => [p.program_id, i]));
-    solo.rows.sort((a, b) => order.get(a.program_id) - order.get(b.program_id));
-    out.push(solo);
-  }
+  if (solo.rows.length) out.push(solo);
   return out;
 }
 
 // ── Deployer portfolio ────────────────────────────────────────
-// Every program deployed by each deployer wallet, built from the API program
-// list merged with the bundled registry (so siblings outside the fetched
-// leaderboard page still count). Purely factual: one wallet can deploy
+// Every program deployed by each deployer wallet, built from the FULL API
+// program list (all pages) merged with the bundled registry, so siblings
+// outside the displayed leaderboard page still count. Purely factual: one wallet can deploy
 // unrelated things, so this never implies a shared project or team. No
 // exclusions — core/infra wallets are listed like any other.
 function buildPortfolios(programs) {
@@ -125,7 +130,12 @@ function buildPortfolios(programs) {
   for (const [id, raw] of Object.entries(registry)) {
     if (id.startsWith("_")) continue;
     const m = regMeta(id);
-    byId.set(id, { program_id: id, name: m.name || null, deployer: m.deployer || null });
+    byId.set(id, {
+      program_id: id,
+      name: m.name || null,
+      deployer: m.deployer || null,
+      cluster: typeof m.cluster === "string" && m.cluster ? m.cluster : null,
+    });
   }
   for (const p of programs) {
     const prev = byId.get(p.program_id) || {};
@@ -134,6 +144,7 @@ function buildPortfolios(programs) {
       program_id: p.program_id,
       name: p.name || prev.name || null,
       deployer: deployerOf(p) || prev.deployer || null,
+      cluster: clusterOf(p) || prev.cluster || null,
       sonar_score: Number(p.sonar_score) || 0,
     });
   }
@@ -272,6 +283,7 @@ function Radar({ count }) {
 
 export default function Home() {
   const [programs, setPrograms] = useState(null);
+  const [allPrograms, setAllPrograms] = useState(null); // every page, for deployer counts
   const [stats, setStats] = useState(null);
   const [error, setError] = useState(null);
   const [updatedAt, setUpdatedAt] = useState(null);
@@ -286,13 +298,30 @@ export default function Home() {
   async function load() {
     try {
       const [p, s] = await Promise.all([
-        fetch(`${API}/api/programs?sort=score&limit=200`).then((r) => r.json()),
+        fetch(`${API}/api/programs?sort=score&limit=${PAGE_SIZE}`).then((r) => r.json()),
         fetch(`${API}/api/stats`).then((r) => r.json()),
       ]);
-      setPrograms(p.programs || []);
+      const first = p.programs || [];
+      setPrograms(first);
       setStats(s);
       setError(null);
       setUpdatedAt(new Date());
+      // The table shows the first page; deployer program counts need every
+      // page, so pull the rest in the background (best effort).
+      try {
+        const all = [...first];
+        const total = Number(p.total) || 0;
+        while (first.length && all.length < total) {
+          const more = await fetch(
+            `${API}/api/programs?sort=score&limit=${PAGE_SIZE}&offset=${all.length}`
+          ).then((r) => r.json());
+          if (!more.programs?.length) break;
+          all.push(...more.programs);
+        }
+        setAllPrograms(all);
+      } catch (e) {
+        setAllPrograms((prev) => prev || first);
+      }
     } catch (e) {
       setError("Signal lost — could not reach the Sonar API. Retrying on next sweep.");
     }
@@ -344,9 +373,16 @@ export default function Home() {
     return arr;
   }, [programs, sort, cat, appsOnly, watchlist]);
 
-  const groups = useMemo(() => (byDeployer && rows ? groupByDeployer(rows) : null), [rows, byDeployer]);
+  // Built from every page (falls back to the first page until the rest load).
+  const portfolios = useMemo(
+    () => buildPortfolios(allPrograms || programs || []),
+    [allPrograms, programs]
+  );
 
-  const portfolios = useMemo(() => buildPortfolios(programs || []), [programs]);
+  const groups = useMemo(
+    () => (byDeployer && rows ? groupByDeployer(rows, portfolios) : null),
+    [rows, byDeployer, portfolios]
+  );
 
   const maxScore = useMemo(
     () => (programs || []).reduce((m, p) => Math.max(m, Number(p.sonar_score) || 0), 1),
@@ -632,7 +668,9 @@ export default function Home() {
                           <td colSpan={COLS.length} className="left">
                             <span className="gname" title={g.title}>{g.label}</span>
                             <span className="gcount">
-                              {g.rows.length} program{g.rows.length === 1 ? "" : "s"}
+                              {g.total && g.total !== g.rows.length
+                                ? `${g.rows.length} of ${g.total} programs`
+                                : `${g.rows.length} program${g.rows.length === 1 ? "" : "s"}`}
                             </span>
                             <span className="gact" title="Combined TX 30D across the group">
                               {nfmt(g.tx30d)} tx 30d
